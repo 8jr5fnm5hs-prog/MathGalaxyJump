@@ -1,0 +1,1 @@
+console.log('MathGalaxy Jump juego base cargado');
